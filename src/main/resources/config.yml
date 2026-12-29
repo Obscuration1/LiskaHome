@@ -1,0 +1,11 @@
+max-homes: 5
+back-po-smrti: true
+spravy:
+  potvrdenie: "&ano jasne"
+  nastaveny: "&7Home &f%home% &7ulozeny."
+  zmazany: "&7Home &f%home% &7zmazany."
+  neexistuje: "&cHome %home% neexistuje."
+  limit: "&cUz mas maximum homov (%max%)."
+  zly-nazov: "&cNazov: 1-16 znakov, len pismena, cisla a _"
+  zoznam: "&7Tvoje homes: &f%homes%"
+  nema-back: "&cNie je kam sa vratit."

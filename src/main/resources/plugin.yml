@@ -1,0 +1,10 @@
+name: LiskaHome
+version: '1.0'
+main: sk.liska.home.LiskaHome
+api-version: '26.3'
+commands:
+  sethome: {usage: "/sethome [nazov]"}
+  home: {usage: "/home [nazov]"}
+  delhome: {usage: "/delhome [nazov]"}
+  homes: {usage: /homes}
+  back: {usage: /back}
